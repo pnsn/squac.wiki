@@ -1,6 +1,6 @@
-* Getting Started
-* Channel Groups
-* Dashboards
-* Monitors
-* Metrics
-* Users & Organizations
+* [Getting Started](https://github.com/pnsn/squac/wiki)
+* [Channel Groups](https://github.com/pnsn/squac/wiki/Channel-Groups)
+* [Dashboards](https://github.com/pnsn/squac/wiki/Dashboards)
+* [Monitors](https://github.com/pnsn/squac/wiki/Monitors)
+* [Metrics](https://github.com/pnsn/squac/wiki/Metrics)
+* [Users & Organizations](https://github.com/pnsn/squac/wiki/User-&-Organization)
