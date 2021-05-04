@@ -1,4 +1,4 @@
-* [Getting Started](https://github.com/pnsn/squac/wiki)
+* [Getting Started](https://github.com/pnsn/squac/wiki/Getting-Started)
 * [Channel Groups](https://github.com/pnsn/squac/wiki/Channel-Groups)
 * [Dashboards](https://github.com/pnsn/squac/wiki/Dashboards)
 * [Monitors](https://github.com/pnsn/squac/wiki/Monitors)
