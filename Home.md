@@ -8,22 +8,32 @@ __SQUAC__ Seismic Quality Assessment Console is built from:
 
 [Organizations and User Roles](#Organizations_and_User_Roles)\
 [Channel groups](#Channel_groups)\
+[Metrics](#Metrics)\
 [Monitors](#Monitors)\
 [Dashboards](#Dashboards)
 
-<img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/124325722-0269b400-db3a-11eb-8370-3aec7ec38840.jpg" width=700 />
-
 ### <a id="Organizations_and_User_Roles"></a> Organizations and User Roles
-[squac.pnsn.org/organizations](https://squac.pnsn.org/organizations) can be navigated to via the orange circle at the top right.  If you've been invited to use squac, check to see if there's an organization you'd fit into and then email that org's admin who can give you a user account and assign you a role.<br>
+
+<img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/124325722-0269b400-db3a-11eb-8370-3aec7ec38840.jpg" width=700 />
+<br>
+
+[squac.pnsn.org/organizations](https://squac.pnsn.org/organizations) can be navigated to via the orange circle at the top right.  If you've been invited to use squac, check to see if there's an organization you'd fit into and then email that org's admin who can give you a user account and assign you a role.  If you'll need your own organization, email squac@uw.edu.
+<br>
 User roles are additive:<br>
-**Viewer** - can see all resources.<br>
+**Viewer** - can see all resources that are public, within their organization, and their own.<br>
 **Reporter** - can create dashboards, channel groups, and monitors.<br>
 **Contributor**- can add metrics and measurements.<br>
-**Organization Admin**- Can add users and assign roles.<br>
+**Organization Admin**- can add users and assign roles.<br>
 
 
 ### <a id="Channel_groups"></a> Channel groups
 Setting up a channel group is straight forward.  Regular expressions are allowed for channels in the search, e.g. [E,H]?Z, ??Z.
+
+### <a id="Metrics"></a> Metrics
+<img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/124330381-24ffcb00-db42-11eb-8872-2871c892a3f7.jpg" width=700 />
+<br><br>
+
+On the [metrics](https://squac.pnsn.org/user/metrics) page, users can find overviews of all metrics.  The link under **Info** points to more detailed descriptions.  Metrics can be edited and added here.  Sample rates are in seconds.
 
 ### <a id="Monitors"></a> Monitors
 
