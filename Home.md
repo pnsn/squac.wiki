@@ -50,7 +50,7 @@ set triggers in the last <u>_&nbsp;12&nbsp;_</u> <br>
 Level: <u>_&nbsp;1&nbsp;_</u>   Min: <u>_&nbsp;1&nbsp;_</u>   Max: (blank) <br>
 (Save) <br>
 
-Alarm when the hourly_mean of at least 1 out of 3 channels in the group "DOSE HH channels" exceeds 0.1 cm/s^2 averaged over the last 2 days- send me and Bob emails: <br>
+Alarm when the hourly_mean of at least 1 out of 3 channels in the group "DOSE HH channels" exceeds 0.1 cm/s^2 averaged over the last 2 days- send me and Bob emails (a level 3 [notification](https://squac.pnsn.org/user/notifications) I previously set up): <br>
 
 <u>_DOSE hourly_mean maximum_</u> <br>
 Will be in alarm when the <u>_max_</u> of <br>
