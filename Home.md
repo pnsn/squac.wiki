@@ -35,7 +35,9 @@ Setting up a channel group is straight forward.  Regular expressions are allowed
 <img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/124330381-24ffcb00-db42-11eb-8872-2871c892a3f7.jpg" width=700 />
 <br><br>
 
-On the [metrics](https://squac.pnsn.org/user/metrics) page, users can find overviews of all metrics.  The link under **Info** points to more detailed descriptions.  Metrics can be edited and added here.  Sample rates are in seconds.
+On the [metrics](https://squac.pnsn.org/metrics) page, users can find overviews of all metrics.  The link under **Info** points to more detailed descriptions.  Metrics can be edited and added here.  Sample rates are in seconds.
+
+[List of metrics (as of Nov 2021)](https://github.com/pnsn/station_metrics/blob/master/station_metrics.md)
 
 ### <a id="Monitors"></a> Monitors
 
