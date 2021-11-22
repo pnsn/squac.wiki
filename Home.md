@@ -60,7 +60,7 @@ Monitors have three levels that can be set by navigating to [notifications setti
 <br><br>
 
 **Note:**
-We are adding the monitor features: "Include in the alarm email which channels are breaching the triggers" and "Alarm me whenever any one channel in this channel group exceeds threshold".
+Monitor features we are currently working on: "Include which channels are breaching threshold in the alarm email" and "Alarm me whenever any one channel in this channel group breaches threshold".
 
 ### <a id="Dashboards"></a> Dashboards
 
