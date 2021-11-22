@@ -59,6 +59,8 @@ Monitors have three levels that can be set by navigating to [notifications setti
 <img alt="Squac_monitors_setup" class="right" src="https://user-images.githubusercontent.com/8429800/124630421-465d0180-de37-11eb-9788-ef1050e7aad3.jpg" width=700 />
 <br><br>
 
+**Note:**
+We are adding the monitor features: "Include in the alarm email which channels are breaching the triggers" and "Alarm me whenever any one channel in this channel group exceeds threshold".
 
 ### <a id="Dashboards"></a> Dashboards
 
