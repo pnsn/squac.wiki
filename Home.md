@@ -43,9 +43,7 @@ On the [metrics](https://squac.pnsn.org/metrics) page, users can find overviews 
 
 Monitors allow users to be notified when the measurements for metrics fall outside of prescribed ranges, or when measurements are missing.
 
-Clicking on the blue &nbsp;>&nbsp; will expand a monitor and allow owners to edit existing monitors.
-
-<img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/124326735-cafc0700-db3b-11eb-959d-45cbb84c1f76.jpg" width=700 />
+<img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/164627593-a1e72dd6-e25d-45ff-8b19-a63c7d31b5cc.jpg" width=1100 />
 <br><br>
 
 Monitors have three levels that can be set by navigating to [notifications settings](https://squac.pnsn.org/user/notifications) via the user panel (orange circle in upper right).  There users can set the action for each level as well as email recipients.  Each level can have an email sent out to just the user or multiple users, or no email at all and **_In Alarm_** is displayed on the [monitors](https://squac.pnsn.org/monitors) page.  Notifications happen when a monitor goes from being not in alarm to being in alarm and gets reset when it goes back to being not in alarm.  So for example, if a station goes down for a week and a monitor is set up to look over the last hour, email gets sent out only once.  Monitors can report on the (count, sum, avg, min, max) of measurements over the designated time window.  They can be set up to be greater than, less than, or within a band.  The "inclusive" checkmark allows users to toggle between being in alarm when the values are within the band (inclusive) or outside of the band (not inclusive).  
@@ -54,15 +52,18 @@ Monitors use measurement starttimes and are run every hour at 5 min past the hou
 
 **Examples of setting up monitors:**
 
-*Left*: Alarm when none of the 28 channels in the group "Seattle HNZ" have uploaded a measurement for the hourly_mean metric in the last 12 hours- don't send an email, just display _In Alarm_ on the monitors page (a level 1 notification I set up):<br>
+*Top*: Set up your alarm.
+<br>
 
-*Right*: Alarm when the hourly_max of at least 1 out of 3 channels in the group "DOSE HH channels" falls outside of 2 cm/s^2 averaged over the last 48 hours- send me and Bob an email (a level 3 notification I set up): <br>
+*Bottom*: Add additional notifications.  Default notification of no email will just display alarm status on the Monitors webpage. <br>
 
-<img alt="Squac_monitors_setup" class="right" src="https://user-images.githubusercontent.com/8429800/124630421-465d0180-de37-11eb-9788-ef1050e7aad3.jpg" width=700 />
+<img alt="Squac_monitors_setup" class="right" src="https://user-images.githubusercontent.com/8429800/164645235-8f4ce35b-83b1-4541-af4e-9c43f2c2db41.jpg" width=700 />
 <br><br>
 
-**Note:**
-Monitor features we are currently working on: "Include which channels are breaching threshold in the alarm email" and "Alarm me whenever any one channel in this channel group breaches threshold".
+*Example email message:*
+
+<img alt="Squac_monitors_setup" class="right" src="https://user-images.githubusercontent.com/8429800/164647225-b4b62a94-320e-437b-be3b-396e46bc702b.jpg" width=500 />
+<br><br>
 
 ### <a id="Dashboards"></a> Dashboards
 
