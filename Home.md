@@ -22,7 +22,7 @@ Request an account & questions: squac-help@uw.edu
 <img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/124325722-0269b400-db3a-11eb-8370-3aec7ec38840.jpg" width=700 />
 <br>
 
-[squac.pnsn.org/organizations](https://squac.pnsn.org/organizations) can be navigated to via the orange circle at the top right.  If you've been invited to use squac, check to see if there's an organization you'd fit into and then email that org's admin who can give you a user account and assign you a role.  If you'll need your own organization, email squac@uw.edu.
+[squac.pnsn.org/organizations](https://squac.pnsn.org/organizations) can be navigated to via the orange circle at the top right.  If you've been invited to use squac, check to see if there's an organization you'd fit into and then email that org's admin who can give you a user account and assign you a role.  If you'll need your own organization, email squac-help@uw.edu.
 <br>
 User roles are additive:<br>
 **Viewer** - can see all resources that are public, within their organization, and their own.<br>
