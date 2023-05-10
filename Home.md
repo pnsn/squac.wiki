@@ -11,11 +11,23 @@ Request an account & questions: squac-help@uw.edu
 
 # squac  ([squac.pnsn.org](https://squac.pnsn.org))
 
+[Quick start guide](#Quick_start_guide)\
+[FAQ](#FAQ)\
 [Organizations and User Roles](#Organizations_and_User_Roles)\
 [Channel groups](#Channel_groups)\
 [Metrics](#Metrics)\
 [Monitors](#Monitors)\
 [Dashboards](#Dashboards)
+
+### <a id="Quick_start_guide"></a> Quick start guide
+After you've emailed [squac-help@uw.edu](mailto:squac-help@uw.edu), you'll be assigned to an organization, e.g. your university or network which will have one admin who can add other users.  Then you'll want to set up channel groups, then dashboards, then monitors.
+
+### <a id="FAQ"></a> FAQ
+Who calculates all the measurements?
+Uploading to SQUAC is user/source agnostic.  Most waveform based measurements are calculated are calculated at PNSN on roughly 20 CPUs.  Latency and gap info are calculated and uploaded at the different ShakeAlert data centers.  Some metrics, e.g. counts of EPIC triggers, are uploaded from other institutions.
+
+What metrics are on what channels?
+Most waveform based metrics are calculated for most channels currently in SQUAC (mostly ANSS channels).  Some externally contributed metrics are specific to ShakeAlert channels, e.g. trigger counts.  Latency and gap info vary by institution where sniffing and uploading codes have been set up.
 
 ### <a id="Organizations_and_User_Roles"></a> Organizations and User Roles
 
