@@ -20,14 +20,18 @@ Request an account & questions: squac-help@uw.edu
 [Dashboards](#dashboards)
 
 ### <a id="quick_start_guide"></a> Quick start guide
-After you've emailed [squac-help@uw.edu](mailto:squac-help@uw.edu), you'll be assigned to an organization, e.g. your university or network which will have one admin who can add other users.  Then you'll want to set up channel groups, then dashboards, then monitors.
+After you've emailed [squac-help@uw.edu](mailto:squac-help@uw.edu), you'll be assigned to an organization, e.g. your university or network which will have an admin who can add other users.  Then you'll want to set up channel groups if some from your org don't already meet your needs, then dashboards and/or monitors.
 
 ### <a id="faq"></a> FAQ
-Who calculates all the measurements?
-Uploading to SQUAC is user/source agnostic.  Most waveform based measurements are calculated are calculated at PNSN on roughly 20 CPUs.  Latency and gap info are calculated and uploaded at the different ShakeAlert data centers.  Some metrics, e.g. counts of EPIC triggers, are uploaded from other institutions.
+<em>Who calculates all the measurements?</em><br>
+Uploading to SQUAC is user/source agnostic.  Many waveform-based measurements are calculated at PNSN on roughly 20 CPUs.  Latency and gap info are calculated and uploaded at the different ShakeAlert data centers and at PNSN.  Some metrics, e.g. counts of EPIC triggers, are uploaded from other institutions.
 
-What metrics are on what channels?
+<em>What metrics are on what channels?</em><br>
 Most waveform based metrics are calculated for most channels currently in SQUAC (mostly ANSS channels).  Some externally contributed metrics are specific to ShakeAlert channels, e.g. trigger counts.  Latency and gap info vary by institution where sniffing and uploading codes have been set up.
+
+<em>How often are metrics calculated?</em><br>
+Most waveform based metrics are calculated hourly and uploaded about 2-3 hours behind real-time.  Latency and gap info mostly have a 10-minute granularity and are uploaded about 20-30 minutes behind real time.  The granularity of metrics can be whatever the contributor of the metric defines.
+
 
 ### <a id="organizations_and_user_roles"></a> Organizations and User Roles
 
@@ -44,7 +48,17 @@ User roles are additive:<br>
 
 
 ### <a id="channel_groups"></a> Channel groups
-Setting up a channel group is straight forward.  Regular expressions are allowed for channels in the search, e.g. [E,H]?Z, ??Z.
+Measurements are applied at the channel level in SQUAC.  To create a channel group, select channels and click "add to included".<br><em>Visibility </em> is defaulted to just the user (Private).  Organization and Public are other options.<br>
+<em>Regular expressions</em> are allowed for channels in the search, e.g. [E,H]?Z, ??Z, CC|UO|UW, ^Q<br>
+<em>Automatic daily updating:</em> Click "add to rules" if you want your channel group to be updated daily using the selection criteria.<br>
+<em>Exclude list:</em> Create an exclude list the same as include.<br>
+<em>Map selection:</em> click icon in the top-right corner of map.<br>
+<em>Add channels from .csv file:</em> Example (net, sta, cha, loc): <br>
+UW, ALKI, HNZ, -- <br>
+IU, ANMO, HNZ, 20 <br>
+<br>
+<img alt="SQUACChanGroups" class="right" src="https://github.com/pnsn/squac/assets/8429800/c9a15f53-fb10-4abe-b076-78195977b1c6.jpg" width=700 />
+
 
 ### <a id="metrics"></a> Metrics
 <img alt="Squac_navigation_bar" class="right" src="https://user-images.githubusercontent.com/8429800/124330381-24ffcb00-db42-11eb-8872-2871c892a3f7.jpg" width=700 />
