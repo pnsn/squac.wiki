@@ -29,8 +29,9 @@ Uploading to SQUAC is user/source agnostic.  Many waveform-based measurements ar
 <em>What metrics are on what channels?</em><br>
 Most waveform based metrics are calculated for most channels currently in SQUAC (mostly ANSS channels).  Some externally contributed metrics are specific to ShakeAlert channels, e.g. trigger counts.  Latency and gap info vary by institution where sniffing and uploading codes have been set up.
 
-<em>How often are metrics calculated?</em><br>
-Most waveform based metrics are calculated hourly and uploaded about 2-3 hours behind real-time.  Latency and gap info mostly have a 10-minute granularity and are uploaded about 20-30 minutes behind real time.  The granularity of metrics can be whatever the contributor of the metric defines.
+<em>How often are measurements calculated and how soon are they available?</em><br>
+Most waveform based metrics are calculated hourly and uploaded about 2-3 hours behind real-time.  Latency and gap info mostly have a 10-minute granularity and are uploaded about 20-30 minutes behind real time.  Externally contributed measurements have variable delay from real-time.<br>
+The granularity of metrics can be whatever the contributor of the metric defines.
 
 
 ### <a id="organizations_and_user_roles"></a> Organizations and User Roles
@@ -48,11 +49,18 @@ User roles are additive:<br>
 
 
 ### <a id="channel_groups"></a> Channel groups
-Measurements are applied at the channel level in SQUAC.  To create a channel group, select channels and click "add to included".<br><em>Visibility </em> is defaulted to just the user (Private).  Organization and Public are other options.<br>
+Measurements are applied at the channel level in SQUAC.  To create a channel group, select channels and click "add to included".<br>
+
+<em>Visibility </em> is defaulted to just the user (Private).  Organization and Public are other options.<br>
+
 <em>Regular expressions</em> are allowed for channels in the search, e.g. [E,H]?Z, ??Z, CC|UO|UW, ^Q<br>
+
 <em>Automatic daily updating:</em> Click "add to rules" if you want your channel group to be updated daily using the selection criteria.<br>
+
 <em>Exclude list:</em> Create an exclude list the same as include.<br>
+
 <em>Map selection:</em> click icon in the top-right corner of map.<br>
+
 <em>Add channels from .csv file:</em> Example (net, sta, cha, loc): <br>
 UW, ALKI, HNZ, -- <br>
 IU, ANMO, HNZ, 20 <br>
