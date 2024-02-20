@@ -29,10 +29,12 @@ Uploading to SQUAC is user/source agnostic.  Many waveform-based measurements ar
 <em>What metrics are on what channels?</em><br>
 Most waveform based metrics are calculated for most channels currently in SQUAC (mostly ANSS channels).  Some externally contributed metrics are specific to ShakeAlert channels, e.g. trigger counts.  Latency and gap info vary by institution where sniffing and uploading codes have been set up.
 
-<em>How often are measurements calculated and how soon are they available?</em><br>
+<em>How often are measurements calculated and how soon are they available in SQUAC?</em><br>
 Most waveform based metrics are calculated hourly and uploaded about 2-3 hours behind real-time.  Latency and gap info mostly have a 10-minute granularity and are uploaded about 20-30 minutes behind real time.  Externally contributed measurements have variable delay from real-time.<br>
 The granularity of metrics can be whatever the contributor of the metric defines.
 
+<em>How often are monitors checked?</em><br>
+Every hour at around 5 minutes past the hour.  If the "daily digest" option is selected, those get checked a few minutes past UTC hour 00.
 
 ### <a id="organizations_and_user_roles"></a> Organizations and User Roles
 
