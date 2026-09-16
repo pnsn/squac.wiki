@@ -76,7 +76,7 @@ IU, ANMO, HNZ, 20 <br>
 
 On the [metrics](https://squac.pnsn.org/metrics) page, users can find overviews of all metrics.  The link under **Info** points to more detailed descriptions.  Metrics can be edited and added here.  Sample rates are in seconds.
 
-[List of metrics](https://github.com/pnsn/station_metrics/blob/master/station_metrics.md) as of Nov 2021, externally contributed metrics not included.
+[List of metrics](https://github.com/pnsn/station_metrics/blob/master/station_metrics.md) as of Sep 2026, externally contributed metrics not included.
 
 ### <a id="monitors"></a> Monitors
 
